@@ -1,4 +1,6 @@
-# Navicast: first milestone
+# Navicast: USB and wireless prototypes
+
+Current development branch: `akshay/wireless-milestone`. The saved USB checkpoint is `akshay/usb-milestone` at `67a053f`. The USB launcher below is retained; wireless has a separate entry point and instructions in [WIRELESS.md](WIRELESS.md).
 
 Mirror live Google Maps navigation from an Android phone to Windows over USB while the physical phone display is off. The phone supplies GPS, maps, routing and internet. The laptop displays the phone's live screen.
 
@@ -36,7 +38,7 @@ The prototype mirrors the whole active phone screen. Other apps or notifications
 
 `Google Maps on Android -> scrcpy over authorized USB/ADB -> Windows mirror`
 
-Scrcpy is the reference technology for this milestone. REA is not needed for this documented mirroring path. Zomato/Swiggy handoff, wireless operation, custom UI and handlebar hardware are later milestones. Debugging authorization is a prototype prerequisite, not a resolved consumer onboarding design.
+Scrcpy is the reference technology for these milestones. REA is not needed for this documented mirroring path. Wireless is implemented on this branch but awaits live phone verification. Zomato/Swiggy handoff, custom UI and handlebar hardware are later milestones. Debugging authorization is a prototype prerequisite, not a resolved consumer onboarding design.
 
 Sources: [scrcpy](https://github.com/Genymobile/scrcpy), [screen-off behavior](https://github.com/Genymobile/scrcpy/blob/master/doc/device.md), [pinned release](https://github.com/Genymobile/scrcpy/releases/tag/v5.0.1).
 
