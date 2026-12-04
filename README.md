@@ -1,6 +1,6 @@
 # Navicast: USB and wireless prototypes
 
-Current development branch: `akshay/wireless-milestone`. The saved USB checkpoint is `akshay/usb-milestone` at `67a053f`. The USB launcher below is retained; wireless has a separate entry point and instructions in [WIRELESS.md](WIRELESS.md).
+Current development branch: `akshay/wireless-milestone`. The saved USB checkpoint is `akshay/usb-milestone` at `1da5b1c`. The USB launcher below is retained; wireless has a separate entry point and instructions in [WIRELESS.md](WIRELESS.md).
 
 Mirror live Google Maps navigation from an Android phone to Windows over USB while the physical phone display is off. The phone supplies GPS, maps, routing and internet. The laptop displays the phone's live screen.
 
